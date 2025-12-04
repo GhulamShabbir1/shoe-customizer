@@ -1,0 +1,170 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+#webglCanvas {
+  width: 100vw;
+  height: 100vh;
+  display: block;
+}
+
+#controlsPanel {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  background: #ffffffcc;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.color-row {
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.color-row label {
+  font-size: 14px;
+  margin-right: 8px;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#webglCanvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+
+/* Add to your main CSS file */
+#color-ui {
+  font-family: Arial, sans-serif;
+}
+
+.layer-section {
+  margin-bottom: 20px;
+}
+
+.layer-section h3, .color-section h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.layer-btn {
+  display: block;
+  width: 100%;
+  padding: 8px 12px;
+  margin: 5px 0;
+  background: #f0f0f0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s;
+}
+
+.layer-btn:hover {
+  background: #e0e0e0;
+}
+
+.layer-btn.active {
+  background: #4CAF50;
+  color: white;
+  border-color: #45a049;
+}
+
+.color-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+#color-picker {
+  width: 100%;
+  height: 40px;
+  border: none;
+  cursor: pointer;
+}
+
+button {
+  padding: 10px;
+  background: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #0b7dda;
+}
+
+#reset-all {
+  background: #f44336;
+}
+
+#reset-all:hover {
+  background: #d32f2f;
+}
+
+#export-model {
+  background: #4CAF50;
+}
+
+#export-model:hover {
+  background: #45a049;
+}
+
+.color-presets h4 {
+  margin: 15px 0 10px 0;
+}
+
+.preset-colors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.color-preset {
+  width: 30px;
+  height: 30px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: transform 0.2s;
+}
+
+.color-preset:hover {
+  transform: scale(1.1);
+  border-color: #333;
+}
+
+/* Instructions */
+.instructions {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.instructions h3 {
+  margin-top: 0;
+}
+
+
+
